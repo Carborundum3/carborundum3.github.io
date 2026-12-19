@@ -3,333 +3,149 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ATX Construction &amp; Maintenance Inc. | Los Angeles Plumbing, Electrical &amp; General Contracting</title>
-  <meta name="description" content="ATX Construction & Maintenance Inc. provides plumbing, electrical, general contracting, and home repairs across Los Angeles. Service and quality first. Call for a free estimate.">
-  <style>
-    :root {
-      --navy: #121212;        /* near-black base */
-      --steel: #1e1e1e;       /* dark charcoal */
-      --orange: #c8102e;      /* sleek red */
-      --orange-dark: #9e0c24; /* deep red */
-      --gold: #d4af37;        /* gold accent */
-      --gold-dark: #b8962e;
-      --light: #f6f4ef;       /* warm off-white */
-      --gray: #5a5a5a;
-      --white: #ffffff;
+  <title>ATX Construction &amp; Maintenance Inc. | Plumbing, Electrical &amp; General Contractor in Los Angeles, CA</title>
+  <meta name="description" content="ATX Construction &amp; Maintenance Inc. is a licensed Los Angeles, California contractor for plumbing, electrical, general contracting and home repairs. Serving all of California. Call (323) 422-0016 for a free estimate.">
+  <link rel="canonical" href="https://atxconstructioninc.com/">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+  <meta name="theme-color" content="#121212">
+  <meta property="og:site_name" content="ATX Construction &amp; Maintenance Inc.">
+  <meta property="og:title" content="ATX Construction &amp; Maintenance Inc. | Plumbing, Electrical &amp; General Contractor in Los Angeles, CA">
+  <meta property="og:description" content="ATX Construction &amp; Maintenance Inc. is a licensed Los Angeles, California contractor for plumbing, electrical, general contracting and home repairs. Serving all of California. Call (323) 422-0016 for a free estimate.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://atxconstructioninc.com/">
+  <meta property="og:image" content="https://atxconstructioninc.com/og-image.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "@id": "https://atxconstructioninc.com/#business",
+  "name": "ATX Construction & Maintenance Inc.",
+  "url": "https://atxconstructioninc.com/",
+  "logo": "https://atxconstructioninc.com/logo-512.png",
+  "image": "https://atxconstructioninc.com/og-image.jpg",
+  "description": "Licensed, insured and bonded contractor based in Los Angeles, CA. Plumbing, electrical, general contracting and home repairs throughout California.",
+  "telephone": "+1-323-422-0016",
+  "email": "atxconstructioninc@gmail.com",
+  "slogan": "Service and Quality First",
+  "areaServed": {
+    "@type": "State",
+    "name": "California"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "06:00",
+      "closes": "20:00"
     }
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-      color: var(--steel);
-      line-height: 1.6;
-    }
-    .topbar {
-      background: var(--navy);
-      color: #cfd6dd;
-      font-size: 0.9rem;
-      text-align: center;
-      padding: 8px 16px;
-      border-bottom: 1px solid var(--gold);
-    }
-    .topbar a { color: var(--gold); text-decoration: none; font-weight: bold; }
-    header {
-      background: var(--white);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
-      border-bottom: 3px solid var(--gold);
-    }
-    .nav-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 24px;
-      flex-wrap: wrap;
-    }
-    .logo { font-size: 1.4rem; font-weight: 800; color: var(--navy); letter-spacing: 0.5px; }
-    .logo a { text-decoration: none; color: var(--navy); }
-    .logo span { color: var(--orange); }
-    nav a {
-      color: var(--steel);
-      text-decoration: none;
-      margin-left: 22px;
-      font-weight: 600;
-      font-size: 0.98rem;
-      padding-bottom: 3px;
-      border-bottom: 2px solid var(--gold);
-    }
-    nav a:hover { color: var(--orange); border-bottom-color: var(--orange); }
-    .hero {
-      background: linear-gradient(rgba(10,10,10,0.86), rgba(10,10,10,0.86)),
-        url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=80");
-      background-size: cover;
-      background-position: center;
-      color: var(--white);
-      text-align: center;
-      padding: 110px 24px;
-      border-bottom: 3px solid var(--gold);
-    }
-    .hero h1 { font-size: 2.8rem; margin-bottom: 10px; line-height: 1.2; }
-    .hero .motto { font-size: 1.35rem; color: var(--gold); font-weight: 700; letter-spacing: 1px; margin-bottom: 16px; }
-    .hero p { font-size: 1.25rem; max-width: 680px; margin: 0 auto 28px; color: #e3e8ed; }
-    .btn {
-      display: inline-block;
-      background: var(--orange);
-      color: #ffffff !important;
-      padding: 14px 34px;
-      border-radius: 4px;
-      border: 2px solid var(--gold);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1.05rem;
-      transition: background 0.2s;
-    }
-    .btn:hover { background: var(--orange-dark); }
-    .btn-outline {
-      background: transparent;
-      border: 2px solid var(--gold);
-      margin-left: 12px;
-    }
-    .btn-outline:hover { background: var(--white); color: var(--navy); }
-    section { padding: 70px 24px; }
-    .container { max-width: 1100px; margin: 0 auto; }
-    .section-title { text-align: center; margin-bottom: 50px; }
-    .section-title h2 { font-size: 2.1rem; color: var(--navy); }
-    .section-title .bar { width: 60px; height: 4px; background: var(--gold); margin: 14px auto 0; }
-    .services { background: var(--light); }
-    .about { background: var(--white); }
-    .specialties { background: var(--navy); color: var(--white); }
-    .specialties .section-title h2 { color: var(--white); }
-    .spec-text {
-      max-width: 780px;
-      margin: 0 auto;
-      text-align: center;
-      font-size: 1.2rem;
-      line-height: 1.9;
-      color: #e3e8ed;
-    }
-    .spec-points {
-      display: flex;
-      gap: 16px;
-      justify-content: center;
-      flex-wrap: wrap;
-      margin-top: 32px;
-    }
-    .spec-tag {
-      border: 2px solid var(--gold);
-      color: var(--gold);
-      padding: 8px 18px;
-      border-radius: 30px;
-      font-weight: 600;
-      font-size: 0.95rem;
-    }
-    .about-text {
-      max-width: 760px;
-      margin: 0 auto;
-      text-align: center;
-      font-size: 1.2rem;
-      color: var(--steel);
-      line-height: 1.8;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 26px;
-    }
-    .card {
-      background: var(--white);
-      border-radius: 8px;
-      padding: 30px 26px;
-      box-shadow: 0 3px 12px rgba(0,0,0,0.07);
-      border-top: 4px solid var(--gold);
-      transition: transform 0.2s;
-    }
-    .card:hover { transform: translateY(-5px); }
-    .card .icon { font-size: 2.4rem; margin-bottom: 14px; }
-    .card h3 { color: var(--navy); margin-bottom: 10px; font-size: 1.3rem; }
-    .card p { color: var(--gray); }
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 30px;
-      text-align: center;
-    }
-    .why-item .num { font-size: 2.6rem; font-weight: 800; color: var(--gold); }
-    .why-item h3 { color: var(--navy); margin: 8px 0; }
-    .why-item p { color: var(--gray); }
-    .reviews { background: var(--white); }
-    .review-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 26px;
-    }
-    .review {
-      background: var(--light);
-      border-radius: 8px;
-      padding: 28px 26px;
-      border-left: 4px solid var(--gold);
-    }
-    .review .stars { color: var(--gold); font-size: 1.1rem; margin-bottom: 10px; letter-spacing: 2px; }
-    .review p { font-style: italic; color: var(--steel); margin-bottom: 14px; }
-    .review .name { font-weight: 700; color: var(--navy); font-style: normal; }
-    .review .meta { font-size: 0.88rem; color: var(--gray); font-style: normal; }
-    .review-empty {
-      grid-column: 1 / -1;
-      text-align: center;
-      border-left: none;
-      border-top: 4px solid var(--gold);
-    }
-    .review-empty p { font-style: normal; color: var(--gray); margin-bottom: 0; }
-    .reviews .yelp-link { text-align: center; margin-top: 36px; }
-    .review-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-    .btn-google { background: var(--navy); }
-    .btn-google:hover { background: #000000; }
-    .map-section { background: var(--white); padding-top: 0; }
-    .map-wrap {
-      max-width: 1000px;
-      margin: 0 auto;
-      border: 3px solid var(--gold);
-      border-radius: 8px;
-      overflow: hidden;
-      line-height: 0;
-    }
-    .map-wrap iframe { width: 100%; height: 360px; border: 0; }
-    .map-placeholder {
-      background: var(--light);
-      text-align: center;
-      padding: 60px 24px;
-      color: var(--gray);
-    }
-    .cta-band {
-      background: var(--orange);
-      color: var(--white);
-      text-align: center;
-      padding: 50px 24px;
-      border-top: 3px solid var(--gold);
-      border-bottom: 3px solid var(--gold);
-    }
-    .cta-band h2 { font-size: 2rem; margin-bottom: 10px; }
-    .cta-band p { font-size: 1.2rem; margin-bottom: 22px; }
-    .cta-band .btn { background: var(--navy); }
-    .cta-band .btn:hover { background: var(--steel); }
-    .estimate { background: var(--light); }
-    .estimate-wrap {
-      max-width: 640px;
-      margin: 0 auto;
-      background: var(--white);
-      padding: 36px 32px;
-      border-radius: 8px;
-      border-top: 4px solid var(--gold);
-      box-shadow: 0 3px 12px rgba(0,0,0,0.07);
-    }
-    .estimate-wrap h2 { color: var(--navy); font-size: 1.6rem; margin-bottom: 6px; text-align: center; }
-    .estimate-wrap .lead { color: var(--gray); margin-bottom: 22px; text-align: center; }
-    .name-row { display: flex; gap: 14px; }
-    .name-row input { margin-bottom: 14px; }
-    .estimate-form input, .estimate-form textarea {
-      width: 100%;
-      padding: 12px 14px;
-      margin-bottom: 14px;
-      border: 1px solid #ccd2d9;
-      border-radius: 4px;
-      font-family: inherit;
-      font-size: 1rem;
-    }
-    .estimate-form input:focus, .estimate-form textarea:focus {
-      outline: none;
-      border-color: var(--gold);
-      box-shadow: 0 0 0 2px rgba(212,175,55,0.25);
-    }
-    .estimate-form button {
-      background: var(--orange);
-      color: #ffffff !important;
-      border: 2px solid var(--gold);
-      padding: 14px 30px;
-      border-radius: 4px;
-      font-weight: 700;
-      font-size: 1.05rem;
-      cursor: pointer;
-      width: 100%;
-    }
-    .estimate-form button:hover { background: var(--orange-dark); }
-    .estimate .form-note { font-size: 0.85rem; color: var(--gray); margin-top: 10px; text-align: center; }
-    footer {
-      background: var(--navy);
-      color: #aeb8c2;
-      text-align: center;
-      padding: 30px 24px;
-      border-top: 3px solid var(--gold);
-    }
-    footer .logo { color: var(--white); margin-bottom: 8px; font-size: 1.2rem; }
-    footer a { color: var(--gold); text-decoration: none; }
-    footer .fineprint { font-size: 0.8rem; color: #7e8a96; margin-top: 12px; }
-    @media (max-width: 600px) {
-      .hero h1 { font-size: 2rem; }
-      .btn-outline { margin-left: 0; margin-top: 12px; }
-      nav a { margin-left: 14px; font-size: 0.9rem; }
-      .logo { font-size: 1.15rem; }
-    }
-  </style>
+  ],
+  "knowsAbout": [
+    "Plumbing",
+    "Electrical",
+    "General contracting",
+    "Home repairs",
+    "Remodeling"
+  ],
+  "sameAs": [
+    "https://www.yelp.com/biz/atx-construction-and-maintenance-lake-los-angeles-2"
+  ]
+}
+  </script>
 </head>
 <body>
 
   <div class="topbar">
-    Serving Los Angeles · <a href="tel:3234220016">Call (323) 422-0016</a>
+    <span class="hide-sm">Based in Los Angeles, serving all of California</span><span class="dot hide-sm">•</span><span class="hide-sm">Open daily 6 AM to 8 PM</span><span class="dot hide-sm">•</span><a href="tel:3234220016">Call (323) 422-0016</a>
   </div>
 
   <header>
     <div class="nav-inner">
-      <div class="logo"><a href="index.html">ATX <span>Construction &amp; Maintenance</span></a></div>
-      <nav>
+      <a class="brand" href="index.html" aria-label="ATX Construction &amp; Maintenance Inc. home">
+        <img src="logo-mark.png" alt="ATX Construction &amp; Maintenance logo" width="46" height="46">
+        <span class="brand-text">
+          <span class="brand-name"><span>ATX</span> Construction &amp; Maintenance</span>
+          <span class="brand-sub">Service and Quality First</span>
+        </span>
+      </a>
+      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <nav id="site-nav">
         <a href="about.html">About</a>
         <a href="index.html#services">Services</a>
-        <a href="index.html#why">Why Us</a>
+        <a href="service-area.html">Service Area</a>
         <a href="index.html#reviews">Reviews</a>
-        <a href="index.html#estimate">Free Estimate</a>
+        <a href="faq.html">FAQ</a>
         <a href="contact.html">Contact</a>
+        <a href="index.html#estimate" class="nav-cta">Free Estimate</a>
       </nav>
     </div>
   </header>
 
   <main>
   <section class="hero">
-    <h1>ATX Construction &amp; Maintenance Inc.</h1>
-    <div class="motto">Service and Quality First</div>
-    <p>We handle plumbing, electrical, general contracting, and home repairs across Los Angeles. Call us and we will get the job done right.</p>
-    <a href="#estimate" class="btn">Get a Free Estimate</a>
-    <a href="tel:3234220016" class="btn btn-outline">Call Now</a>
+    <span class="eyebrow">Los Angeles, California Contractor</span>
+    <h1><span>ATX</span> Construction &amp; Maintenance Inc.</h1>
+    <p>Plumbing, electrical, general contracting and home repairs. Based in Los Angeles and serving all of California. Call us and we will get the job done right.</p>
+    <div class="hero-actions">
+      <a href="#estimate" class="btn">Get a Free Estimate</a>
+      <a href="tel:3234220016" class="btn btn-outline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call (323) 422-0016</a>
+    </div>
+    <div class="trust-row">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg> Licensed, Insured &amp; Bonded</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5 10 17 19 7"/></svg> CSLB #1122013</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Open Daily 6 AM to 8 PM</span>
+    </div>
   </section>
 
   <section class="services" id="services">
     <div class="container">
       <div class="section-title">
+        <span class="kicker">Our Services</span>
         <h2>What We Do</h2>
         <div class="bar"></div>
       </div>
       <div class="grid">
         <div class="card">
-          <div class="icon">🔧</div>
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
           <h3>Plumbing</h3>
           <p>We fix leaks, install fixtures, and take care of the plumbing problems around your home.</p>
+          <a class="card-link" href="plumbing.html">Learn more &rarr;</a>
         </div>
         <div class="card">
-          <div class="icon">⚡</div>
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
           <h3>Electrical</h3>
           <p>We handle wiring, lighting, outlets, and other electrical work, done safely and to code.</p>
+          <a class="card-link" href="electrical.html">Learn more &rarr;</a>
         </div>
         <div class="card">
-          <div class="icon">🏠</div>
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg></div>
           <h3>General Contracting</h3>
           <p>We take on remodels, repairs, and bigger projects and manage the work from start to finish.</p>
+          <a class="card-link" href="general-contracting.html">Learn more &rarr;</a>
         </div>
         <div class="card">
-          <div class="icon">🛠️</div>
-          <h3>And More</h3>
-          <p>Have a job that is not listed here? Give us a call. There is a good chance we can help.</p>
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg></div>
+          <h3>Home Repairs &amp; More</h3>
+          <p>Repairs and upkeep around the house, and jobs not listed here. Give us a call. There is a good chance we can help.</p>
+          <a class="card-link" href="home-repairs.html">Learn more &rarr;</a>
         </div>
       </div>
     </div>
@@ -338,22 +154,23 @@
   <section id="why">
     <div class="container">
       <div class="section-title">
+        <span class="kicker">Why ATX</span>
         <h2>Why Work With Us</h2>
         <div class="bar"></div>
       </div>
       <div class="why-grid">
         <div class="why-item">
-          <div class="num">✓</div>
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
           <h3>Licensed and Insured</h3>
           <p>You are covered and in good hands on every job.</p>
         </div>
         <div class="why-item">
-          <div class="num">★</div>
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg></div>
           <h3>Quality Work</h3>
           <p>We do it right the first time and stand behind what we do.</p>
         </div>
         <div class="why-item">
-          <div class="num">📍</div>
+          <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
           <h3>Local and Reliable</h3>
           <p>We are based in the LA area and we show up when we say we will.</p>
         </div>
@@ -361,21 +178,28 @@
     </div>
   </section>
 
-  <div class="cta-band">
-    <h2>Need a Repair or a Quote?</h2>
-    <p>Call us today. Estimates are free and there is no pressure.</p>
-    <a href="tel:3234220016" class="btn">Call (323) 422-0016</a>
+  <div class="cta-wrap">
+    <div class="cta-panel">
+      <h2>Need a Repair or a Quote?</h2>
+      <p>Call us today. Estimates are free and there is no pressure.</p>
+      <a href="tel:3234220016" class="btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg> Call (323) 422-0016</a>
+    </div>
   </div>
 
   <section class="reviews" id="reviews">
     <div class="container">
-      <div class="section-title">
-        <h2>Leave Us a Review</h2>
-        <div class="bar"></div>
-      </div>
-      <div class="yelp-link review-buttons">
-        <a class="btn" href="https://www.yelp.com/biz/atx-construction-and-maintenance-lake-los-angeles-2" target="_blank" rel="noopener">Review Us on Yelp</a>
-        <a class="btn btn-google" href="https://g.page/r/Ca1OhF56kV_yEAE/review" target="_blank" rel="noopener">Review Us on Google</a>
+      <div class="review-card">
+        <div class="stars"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg></div>
+        <h2>Happy With Our Work?</h2>
+        <p>Reviews help other California homeowners find us. It only takes a minute and it means a lot to our family business.</p>
+        <div class="review-buttons">
+          <a class="btn" href="https://g.page/r/Ca1OhF56kV_yEAE/review" target="_blank" rel="noopener">Review Us on Google</a>
+          <a class="btn btn-dark" href="https://www.yelp.com/biz/atx-construction-and-maintenance-lake-los-angeles-2" target="_blank" rel="noopener">Review Us on Yelp</a>
+        </div>
+        <div class="review-qr">
+          <img src="review-qr.png" alt="QR code that opens our Google review page" width="96" height="96">
+          <span>On a computer? Scan this with your phone<br>to leave a Google review.</span>
+        </div>
       </div>
     </div>
   </section>
@@ -383,24 +207,25 @@
   <section class="estimate" id="estimate">
     <div class="container">
       <div class="section-title">
+        <span class="kicker">Free, No Pressure</span>
         <h2>Get a Free Estimate</h2>
         <div class="bar"></div>
       </div>
       <div class="estimate-wrap">
-        <h2>Request a Free Estimate</h2>
+        <h3>Request a Free Estimate</h3>
         <p class="lead">Fill out the form and we will get back to you.</p>
         <div class="estimate-form">
           <form action="https://formspree.io/f/xjgdaobb" method="POST">
             <div class="name-row">
-              <input type="text" name="first_name" placeholder="First Name" aria-label="First Name" required>
-              <input type="text" name="last_name" placeholder="Last Name" aria-label="Last Name" required>
+              <input type="text" name="first_name" placeholder="First Name" aria-label="First Name" autocomplete="given-name" required>
+              <input type="text" name="last_name" placeholder="Last Name" aria-label="Last Name" autocomplete="family-name" required>
             </div>
-            <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" required>
-            <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" required>
+            <input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone Number" autocomplete="tel" required>
+            <input type="email" name="email" placeholder="Email Address" aria-label="Email Address" autocomplete="email" required>
             <textarea name="message" rows="5" placeholder="Tell us what you need" aria-label="Message" required></textarea>
-            <button type="submit">Send Message</button>
+            <button type="submit" class="btn">Send Message</button>
           </form>
-          <p class="form-note">Prefer to talk? Call us at (323) 422-0016.</p>
+          <p class="form-note">Prefer to talk? Call us at <a href="tel:3234220016">(323) 422-0016</a>.</p>
         </div>
       </div>
     </div>
@@ -409,29 +234,71 @@
   <section class="map-section">
     <div class="container">
       <div class="section-title">
+        <span class="kicker">Where We Work</span>
         <h2>Our Service Area</h2>
         <div class="bar"></div>
       </div>
-      <p style="text-align:center; color:var(--gray); margin-bottom:28px;">We come to you. We serve Los Angeles and the surrounding communities, including the Antelope Valley.</p>
+      <p class="area-text">We come to you. Based in the Los Angeles area, including the Antelope Valley, we take on jobs throughout California.</p>
       <div class="map-wrap">
         <iframe
-          src="https://www.google.com/maps?q=Los+Angeles+County,+CA&z=9&output=embed"
+          src="https://www.google.com/maps?q=California&z=6&output=embed"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
-          title="ATX Construction & Maintenance service area in greater Los Angeles"></iframe>
+          title="ATX Construction &amp; Maintenance service area: California"></iframe>
       </div>
     </div>
   </section>
-
   </main>
 
   <footer>
-    <div class="logo">ATX <span style="color:var(--gold)">Construction &amp; Maintenance Inc.</span></div>
-    <p>Serving Los Angeles · <a href="tel:3234220016">(323) 422-0016</a></p>
-    <p><a href="https://www.yelp.com/biz/atx-construction-and-maintenance-lake-los-angeles-2" target="_blank" rel="noopener">Find us on Yelp</a></p>
-    <p class="fineprint">Licensed and insured. CSLB License #1122013.</p>
-    <p class="fineprint">&copy; 2026 ATX Construction &amp; Maintenance Inc.</p>
+    <div class="footer-inner">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:14px">
+          <img src="logo-mark.png" alt="" width="46" height="46">
+          <span class="brand-text"><span class="brand-name"><span>ATX</span> Construction &amp; Maintenance Inc.</span></span>
+        </a>
+        <p>Plumbing, electrical, general contracting and home repairs. Based in Los Angeles, serving all of California.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:3234220016">(323) 422-0016</a></p>
+        <p><a href="mailto:atxconstructioninc@gmail.com">atxconstructioninc@gmail.com</a></p>
+        <p>Open daily, 6 AM to 8 PM</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <p><a href="plumbing.html">Plumbing</a></p>
+        <p><a href="electrical.html">Electrical</a></p>
+        <p><a href="general-contracting.html">General Contracting</a></p>
+        <p><a href="home-repairs.html">Home Repairs</a></p>
+        <p><a href="service-area.html">Service Area</a></p>
+        <p><a href="faq.html">FAQ</a></p>
+      </div>
+      <div>
+        <h4>Find Us</h4>
+        <p><a href="https://g.page/r/Ca1OhF56kV_yEAE/review" target="_blank" rel="noopener">Review us on Google</a></p>
+        <p><a href="https://www.yelp.com/biz/atx-construction-and-maintenance-lake-los-angeles-2" target="_blank" rel="noopener">Find us on Yelp</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Licensed, insured and bonded. CSLB License #1122013.</span>
+      <span>&copy; 2026 ATX Construction &amp; Maintenance Inc.</span>
+    </div>
   </footer>
 
+  <script>
+    (function () {
+      var btn = document.querySelector('.menu-toggle');
+      var nav = document.getElementById('site-nav');
+      if (!btn || !nav) return;
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+      nav.addEventListener('click', function (e) {
+        if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+      });
+    })();
+  </script>
 </body>
 </html>
