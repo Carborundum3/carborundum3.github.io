@@ -93,27 +93,29 @@
 </head>
 <body>
 
-  <div class="topbar">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="topbar" role="region" aria-label="Phone number">
     <span class="hide-sm">Based in Los Angeles, serving all of California</span><span class="dot hide-sm">•</span><a href="tel:3234220016">Call (323) 422-0016</a>
   </div>
 
   <header>
     <div class="nav-inner">
-      <a class="brand" href="index.html" aria-label="ATX Construction &amp; Maintenance Inc. home">
-        <img src="logo-mark.png" alt="ATX Construction &amp; Maintenance logo" width="46" height="46">
+      <a class="brand" href="index.html">
+        <img src="logo-mark.png" alt="" width="46" height="46">
         <span class="brand-text">
           <span class="brand-name"><span>ATX</span> Construction &amp; Maintenance</span>
           <span class="brand-sub">Service and Quality First</span>
         </span>
       </a>
-      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
-      <nav id="site-nav">
+      <nav id="site-nav" aria-label="Main">
         <a href="about.html">About</a>
-        <a href="index.html#services" class="active">Services</a>
+        <a href="index.html#services" class="active" aria-current="page">Services</a>
         <a href="service-area.html">Service Area</a>
         <a href="index.html#reviews">Reviews</a>
+        <a href="gallery.html">Our Work</a>
         <a href="faq.html">FAQ</a>
         <a href="contact.html">Contact</a>
         <a href="index.html#estimate" class="nav-cta">Free Estimate</a>
@@ -121,7 +123,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main" tabindex="-1">
   <div class="page-head">
     <h1>Home Repairs</h1>
     <p>Service and Quality First</p>
@@ -185,28 +187,29 @@
         <p>Plumbing, electrical, general contracting and home repairs. Based in Los Angeles, serving all of California.</p>
       </div>
       <div>
-        <h4>Contact</h4>
+        <h2 class="footer-h">Contact</h2>
         <p><a href="tel:3234220016">(323) 422-0016</a></p>
         <p><a href="mailto:atxconstructioninc@gmail.com">atxconstructioninc@gmail.com</a></p>
       </div>
       <div>
-        <h4>Services</h4>
+        <h2 class="footer-h">Services</h2>
         <p><a href="plumbing.html">Plumbing</a></p>
         <p><a href="electrical.html">Electrical</a></p>
         <p><a href="general-contracting.html">General Contracting</a></p>
         <p><a href="home-repairs.html">Home Repairs</a></p>
         <p><a href="service-area.html">Service Area</a></p>
+        <p><a href="gallery.html">Our Work</a></p>
         <p><a href="faq.html">FAQ</a></p>
       </div>
       <div>
-        <h4>Find Us</h4>
-        <p><a href="https://g.page/r/Ca1OhF56kV_yEAE/review" target="_blank" rel="noopener">Review us on Google</a></p>
-        <p><a href="https://www.yelp.com/biz/atx-construction-and-maintenance-lake-los-angeles-2" target="_blank" rel="noopener">Find us on Yelp</a></p>
+        <h2 class="footer-h">Find Us</h2>
+        <p><a href="https://g.page/r/Ca1OhF56kV_yEAE/review" target="_blank" rel="noopener">Review us on Google<span class="sr-only"> (opens in a new tab)</span></a></p>
+        <p><a href="https://www.yelp.com/biz/atx-construction-and-maintenance-lake-los-angeles-2" target="_blank" rel="noopener">Find us on Yelp<span class="sr-only"> (opens in a new tab)</span></a></p>
       </div>
     </div>
     <div class="footer-bottom">
       <span>Licensed, insured and bonded. CSLB License #1122013.</span>
-      <span>&copy; 2026 ATX Construction &amp; Maintenance Inc.</span>
+      <span>&copy; 2026 ATX Construction &amp; Maintenance Inc. &middot; <a href="accessibility.html">Accessibility</a></span>
     </div>
   </footer>
 
@@ -221,6 +224,11 @@
       });
       nav.addEventListener('click', function (e) {
         if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); btn.focus();
+        }
       });
     })();
   </script>
